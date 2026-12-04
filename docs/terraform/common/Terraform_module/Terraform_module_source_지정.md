@@ -23,7 +23,7 @@ module "gce_disk" {
   source = "../modules/gce_disk"
 
 # GitHub Source
-#  source = "git::https://github.com/wocheon/1.IaC.git//terraform/modules/gcp/gce_disk?ref=master"
+#  source = "git::https://github.com/wocheon/iac-notes.git//terraform/modules/gcp/gce_disk?ref=master"
 
 # Google Cloud Storage Source
 #  source = "gcs::https://www.googleapis.com/storage/v1/terraform-module-bucket-wocheon07/modules/gce_disk.zip"
@@ -69,7 +69,7 @@ module "gce_disk" {
   
   ### 모듈내 지정 방법 ###
   module "gce_disk" {
-    source = "git::https://github.com/wocheon/1.IaC.git//terraform/modules/gcp/gce_disk?ref=master"
+    source = "git::https://github.com/wocheon/iac-notes.git//terraform/modules/gcp/gce_disk?ref=master"
   }
   ```
 
